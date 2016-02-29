@@ -8,7 +8,7 @@ Properties
 ## Example :
 ````````````
 form.fields.number({
-    widget: gForm.widgets.select(),
+    widget: form.widgets.select(),
     choices:(function(){ // Display select as a range from -50 to 50
         var range = [];
         var k=0;
