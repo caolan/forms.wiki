@@ -16,7 +16,6 @@ form.fields.number({
            range[k]=v;
            k++;
         }
-        console.log(range);
         return range;
     })(),
     value: 50, // Default value
